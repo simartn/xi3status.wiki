@@ -1,7 +1,3 @@
-# Wiki: xi3status
-A status line creater for i3bar
-
-## Developement guidlines
 This software should become as good as i3.
 Because of this we have quite the same developement guidelines as the i3 project:
 
